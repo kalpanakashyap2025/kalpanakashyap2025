@@ -11,13 +11,13 @@
 ---
 
 ### 🤝 Connect with me:
-[![LinkedIn](https://shields.io)](https://www.linkedin.com/in/kalpana-kashyap/)
+[![LinkedIn](https://shields.io)](https://linkedin.com)
 [![Gmail](https://shields.io)](mailto:Kalpanakashyap2025@gmail.com)
 
 ### 🔭 I'm currently working on:
-* Building interactive **Power BI** dashboards, star-schema semantic models, and custom **DAX / Power Query** solutions [0.1.3]
-* Automating **SQL Server** & **Python** ETL workflows (CTEs, stored procedures, REST APIs) for FMCG & financial analytics [0.1.3]
-* Pursuing an **MBA in Finance & Business Analytics** at Manav Rachna University [0.1.3]
+* Building interactive **Power BI** dashboards, star-schema semantic models, and custom **DAX / Power Query** solutions
+* Automating **SQL Server** & **Python** ETL workflows (CTEs, stored procedures, REST APIs) for FMCG & financial analytics
+* Pursuing an **MBA in Finance & Business Analytics** at Manav Rachna University
 * Practicing fingerstyle & acoustic arrangements on my **guitar** 🎸
 
 ---
@@ -34,5 +34,5 @@
 ### 📊 GitHub Stats
 
 <div align="center">
-  <img src="https://herokuapp.com" alt="Kalpana Kashyap GitHub Streak" />
+  <img src="https://demolab.com" alt="Kalpana Kashyap GitHub Streak" />
 </div>
