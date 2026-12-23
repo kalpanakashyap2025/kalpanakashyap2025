@@ -1,6 +1,6 @@
 <div align="center">
 
-![Profile Views](https://komarev.com)
+![Profile Views](https://komarev.com/ghpvc/?username=kalpanakashyap2025 )
 
 # Hello
 
@@ -11,8 +11,10 @@
 ---
 
 ### 🤝 Connect with me:
-[![LinkedIn](https://shields.io)](https://linkedin.com)
-[![Gmail](https://shields.io)](mailto:Kalpanakashyap2025@gmail.com)
+* 🔗 **LinkedIn:** [linkedin.com](https://linkedin.com)
+* 📩 **Email:** Kalpanakashyap2025@gmail.com
+
+---
 
 ### 🔭 I'm currently working on:
 * Building interactive **Power BI** dashboards, star-schema semantic models, and custom **DAX / Power Query** solutions
@@ -23,17 +25,19 @@
 ---
 
 ### 🛠️ Tech Stack & Tools
-![Power BI](https://shields.io)
-![DAX](https://shields.io)
-![SQL Server](https://shields.io)
-![Python](https://shields.io)
-![Microsoft Excel](https://shields.io)
-![Microsoft Fabric](https://shields.io)
+
+| BI & Visualization | Data Engineering & Databases | Analytics & Productivity |
+| :--- | :--- | :--- |
+| **Power BI** (Desktop & Service) | **SQL Server** (T-SQL, CTEs, Stored Procs) | **Advanced Excel** (Power Pivot, VBA) |
+| **DAX & Power Query (M)** | **Python** (Pandas, REST APIs, ETL) | **Microsoft Fabric** |
+| **Star-Schema Modeling & RLS** | **Paginated Reports** | **Git & GitHub** |
 
 ---
 
 ### 📊 GitHub Stats
 
 <div align="center">
-  <img src="https://demolab.com" alt="Kalpana Kashyap GitHub Streak" />
+  <a href="https://git.io/streak-stats">
+    <img src="https://streak-stats.demolab.com/?user=kalpanakashyap2025" alt="GitHub Streak" />
+  </a>
 </div>
