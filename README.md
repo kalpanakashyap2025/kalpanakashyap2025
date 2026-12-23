@@ -24,6 +24,7 @@
 
 ### 🛠️ Tech Stack & Tools
 ![Power BI](https://shields.io)
+![DAX](https://shields.io)
 ![SQL Server](https://shields.io)
 ![Python](https://shields.io)
 ![Microsoft Excel](https://shields.io)
