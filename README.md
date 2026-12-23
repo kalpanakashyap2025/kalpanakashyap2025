@@ -11,7 +11,7 @@
 ---
 
 ### 🤝 Connect with me:
-* 🔗 **LinkedIn:** [[linkedin.com](https://linkedin.com)](https://www.linkedin.com/in/kalpana-kashyap/)
+* 🔗 **LinkedIn:** (https://www.linkedin.com/in/kalpana-kashyap/)
 * 📩 **Email:** Kalpanakashyap2025@gmail.com
 
 ---
