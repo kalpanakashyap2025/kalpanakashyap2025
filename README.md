@@ -19,7 +19,7 @@
 * Building interactive **Power BI** dashboards, star-schema semantic models, and custom **DAX / Power Query** solutions
 * Automating **SQL Server** & **Python** ETL workflows (CTEs, stored procedures, REST APIs) for FMCG & financial analytics
 * Pursuing an **MBA in Finance & Business Analytics** at Manav Rachna University
-* Practicing fingerstyle & acoustic arrangements on my **guitar** 🎸
+* Trying to live a healthy, sustainable lifestyle and playing badminton 🏸🌿
 
 ---
 
