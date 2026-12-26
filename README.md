@@ -18,6 +18,7 @@
 ### 🔭 I'm currently working on:
 * Building interactive **Power BI** dashboards, star-schema semantic models, and custom **DAX / Power Query** solutions
 * Automating **SQL Server** & **Python** ETL workflows (CTEs, stored procedures, REST APIs) for FMCG & financial analytics
+* Exploring end-to-end cloud analytics and data pipelines with Microsoft Fabric & Azure ☁️
 * Pursuing an **MBA in Finance & Business Analytics** at Manav Rachna University
 * Trying to live a healthy, sustainable lifestyle and playing badminton 🏸🌿
 
